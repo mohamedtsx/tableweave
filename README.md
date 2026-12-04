@@ -13,8 +13,14 @@ WP-01–WP-03 are accepted. The root provides controller/subscription hooks;
 WP-04's bounded native/collection producer is agent-approved under delegated
 authority for the recorded G-01 scope, not personal maintainer acceptance.
 WP-05's plain resource adapter/hook has delegated scoped G-03 approval as well.
-`DataTable` and the whole-table facade remain unavailable. Nothing is
-published; [TASKS.md](TASKS.md) owns current acceptance/review status.
+WP-09 now has provisional `defineTable`/`useDataTable`/`DataTable` and details source
+composition, explicit source exports and CSS wiring. Historical dist is not rebuilt;
+runtime/visual/SSR/packed and independent acceptance remain deferred. See the
+[qualified source boundary](docs/engineering/wp-09-private-composition.md).
+WP-10 also has provisional [manual reorder controls](docs/engineering/wp-10-private-reordering.md)
+and guarded row notification/pager source. Drag support remains user-blocked;
+no sortable adapter or G-02 acceptance is claimed. Nothing is published;
+[TASKS.md](TASKS.md) owns current acceptance/review status.
 
 ## Start here
 
@@ -102,8 +108,8 @@ is enabled by these local commands.
 | `pnpm pack:start` | Actual-tarball Start strict install/types/build/dev+production HTTP/browser proof; no workspace aliases |
 | `pnpm test:filter-tools` | Candidate helper/option-source/date vectors; UI/packet acceptance remains separate |
 | `pnpm pack:check` | Inspect tarballs; unpatched types/imports/bundles and43 tool cases, plus separate explicit-profile38 control/19 real-composition/10 focus production cases |
-| `pnpm storybook` | Local synthetic vendor scene at `http://127.0.0.1:6006`; telemetry disabled |
-| `pnpm storybook:build` | Build the static smoke workbench, without deploying it |
+| `pnpm storybook` | Local synthetic catalog at `http://127.0.0.1:6006`; telemetry disabled |
+| `pnpm storybook:build` | Build the static catalog; no deployment or interaction-test claim |
 | `pnpm test:browser` | Baseline/native/resource, actual tools, source controls, emitted composition and built Storybook; build first |
 | `pnpm test:controls:source` | Six serialized source control/renderer scopes; actual vendor dependencies and one source factory registry |
 | `pnpm test:controls:public` | Retained38 controls/four plays plus real19 composition/four plays/ten focus cases; frozen outputs and distinct named evidence runs |
@@ -158,13 +164,69 @@ consumer automatically. Unpatched public declarations remain separately tested;
 ordinary unpatched grouped/Strict styled runtime is not advertised as supported.
 
 
+## Provisional WP-11 examples
+
+The [workbench source catalog](docs/design/storybook.md#provisional-wp-11-catalog)
+authors33 facade stories over three synthetic domains. Separate
+[styled/headless Vite entries](apps/examples/vite/README.md),
+[wired recipes](apps/examples/recipes/README.md) and an
+[unmounted Start recipe](apps/example-start/src/recipes/wp11/README.md) use public
+APIs. Source/light intake passes; story plays, current emitted builds, routing,
+SSR/hydration, ordinary packed consumers and independent acceptance remain unrun.
+Historical root-command results above are not exact-current-head WP-11 CI proof.
+
+Actual checked source-only programs, without build/emission:
+
+```sh
+pnpm exec tsc -p apps/storybook/src/workbench/tsconfig.light.json --pretty false
+pnpm exec tsc -p apps/storybook/tsconfig.examples-light.json --pretty false
+pnpm exec tsc -p apps/example-start/tsconfig.wp11-light.json --pretty false
+pnpm exec tsc -p tests/workbench/wp11-next-connection/tsconfig.light.json --pretty false
+pnpm exec tsc -p tests/workbench/wp11-start-retirement/tsconfig.source-light.json --pretty false
+```
+
+These use explicit public-entry source aliases, not published/packed declarations.
+Do not substitute them for framework/consumer checks or run a deferred fixture's
+install/build commands as part of LIGHT. The [Next source correction](tests/workbench/wp11-next-connection/README.md)
+is now intaken provisionally; it supersedes the original sealed README's timing-based
+cleanup description. Actual Next build/RSC/hydration remains unrun. The
+[standard-route Start source](docs/planning/wp-11-start-facade-plan.md#current-provisional-packet-intake)
+is also intaken, with corrected parent retirement and test values. Its checked source
+program deliberately excludes generated-dependent router assembly; actual generation,
+whole-app typing and mounted SSR/hydration remain unrun. Drag/G-02 remains user-blocked
+and full WP-11 remains incomplete.
+
+## Provisional current-archive tooling
+
+The [WP-13 driver](tests/consumers/wp13/README.md) and
+[family-runner source](tests/consumers/wp13-runtime/README.md) are authored, not
+executed packed-consumer evidence. The current
+[error-attribution correction](tests/consumers/wp13-runtime-errors/README.md)
+supersedes the earlier runner's global browser-error exemption without rewriting
+its original seal or logs. Actual current archives, reviewed consumer locks/native
+files/browser inputs and per-phase main selection are still required.
+
+Checked source-only commands:
+
+```sh
+node tests/consumers/wp13-runtime-errors/check-source.mjs
+pnpm exec tsc -p tests/consumers/wp13-runtime/tsconfig.light.json --pretty false
+```
+
+The compile checks public TS positives/Playwright option types through explicit
+source aliases; production MJS remains untyped and unexecuted. Do not invoke the
+CLI, helper tests or family runtimes during LIGHT. Historical root generation/
+package expectations remain unchanged; these new fixtures are not automatically
+registered in `pnpm check`, and no new generation/package acceptance is claimed.
+
 ## Authority and licensing
 
 The [Notion PRD](https://app.notion.com/p/mohamedtsx/Tableweave-PRD-42061b5e62648054aa06dcb0ed4ba0c8)
 owns product intent. The [Notion HLD](https://app.notion.com/p/mohamedtsx/Tableweave-HLD-42061b5e626480e3a52acda4a3c00527)
 is the completed technical/design baseline **ready for review**. Local focused
 owners preserve both, with provenance and any conflicts recorded explicitly.
-The existing Figma prototype is exploratory, not an approved visual contract.
+The specific referenced table scene has appearance-only approval; the broader
+prototype is exploratory. Neither is behavioral, accessibility or release approval.
 
 MIT is selected for Tableweave's own source. [Licensing readiness](docs/operations/releasing.md#licensing-and-publication-inputs)
 tracks the legal notice, third-party obligations and publication rights; no
